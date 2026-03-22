@@ -1,0 +1,13 @@
+name: gatk-pipeline
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - bwa
+  - samtools
+  - gatk4
+  - fastqc
+  - multiqc
+  - snpeff
+  - aria2
+  - openjdk=17
