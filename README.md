@@ -1,4 +1,4 @@
-# GATK Variant Calling Pipeline
+# GATK Germline Variant Calling Pipeline
 
 ## Overview
 This project implements a reproducible germline variant calling pipeline using GATK best practices. The workflow processes paired-end FASTQ files through quality control, alignment, post-processing, variant calling, filtering, and functional annotation.
